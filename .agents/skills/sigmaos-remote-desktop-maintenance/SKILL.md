@@ -1,6 +1,6 @@
 ---
 name: sigmaos-remote-desktop-maintenance
-description: Maintain SigmaOS-remote-desktop (system): VNC/RDP remote desktop sharing
+description: "Maintain SigmaOS-remote-desktop (system): VNC/RDP remote desktop sharing"
 ---
 
 # SigmaOS-remote-desktop Maintenance & Parity Skill
