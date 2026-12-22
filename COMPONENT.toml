@@ -5,5 +5,9 @@ description = "VNC/RDP remote desktop sharing"
 contracts = ['remote-desktop-client', 'vnc-bridge', 'rdp-session-manager']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/gliff']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
