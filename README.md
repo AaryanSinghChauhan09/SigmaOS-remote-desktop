@@ -1,7 +1,7 @@
 # SigmaOS-remote-desktop
 
 - **Description:** VNC/RDP remote desktop sharing
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~236 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-system`
